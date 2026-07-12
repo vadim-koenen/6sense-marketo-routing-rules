@@ -36,7 +36,7 @@ Companion repos:
 - [scoring-model-design-patterns](https://github.com/vadim-koenen/scoring-model-design-patterns) — keeps account-level intent from corrupting your person-level scoring.
 
 Field notes on ABM operations:
-[vadim-koenen.github.io/abm](https://vadim-koenen.github.io/abm/)
+[vadimkoenen.com/6sense-marketo-integration](https://vadimkoenen.com/6sense-marketo-integration/)
 
 ## License
 
@@ -48,4 +48,4 @@ Maintained by **Vadim Koenen** — marketing automation, RevOps, and GTM systems
 
 - Website: https://vadimkoenen.com
 - LinkedIn: https://www.linkedin.com/in/vadim-koenen-mba/
-- Field notes & case studies: https://vadim-koenen.github.io/
+- Field notes & case studies: https://vadimkoenen.com/case-studies/6sense-marketo-mitel/
